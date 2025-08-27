@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    width: 90%;
+    margin: auto;
+}
+.absolute {position: absolute;}
+.relative {position: relative;
+width: 1300px;
+height: 924px;}
+.d-flex{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.d-f{
+    display: flex;
+    justify-content: space-evenly;
+}
+.col-4 {width: calc(100% / 12 * 4);}
+.col-6 {width: calc(100% / 12 * 6);}
+.col-8 {width: calc(100% / 12 * 8);}
+ul{
+    list-style: none;
+}
+.py-5{
+    padding-top: 40px;
+    padding-bottom: 30px;
+}
+.styl{
+    list-style-image: url(../images/Vector.png);
+    padding-top: 20px;
+    padding-left: 50px;
+    vertical-align: top;
+}
+.styl li{
+    padding: 20px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    padding: 0 20px;
+}
+.logo h6{
+    font-size: 19px;
+    padding-left: 10px;
+
+}
+nav{
+    padding:30px 60px;
+}
+footer{
+    padding:60px 80px;
+}
+.w-50{
+    width: 68%;
+}
+.w-20{
+    width: 30%;
+}
+i{
+    padding: 30px;
+}
+.align{
+   text-align: center;
+}
+.align h2{
+    font-size: 78px;
+    padding-bottom: 20px;
+}
+.text{
+    padding: 20px;
+    margin-bottom: 30px;
+}
+.text p{
+    margin-bottom: 30px;
+}
+header{
+    margin:70px;
+}
+.image{
+    border-radius: 20px;
+}
+.sect{
+    background-color: rgba(244, 244, 244, 1);
+    margin:70px;
+    padding-top: 90px;
+    padding-right:60px;
+    padding-left: 60px;
+}
+.fo{
+    font-size: 50px;
+    margin-left: 60px;
+    padding-bottom: 50px;
+}
+.fo-light{
+    font-size: 36px;
+    margin-left: 60px;
+    padding-bottom: 30px;
+    padding-top: 20px;
+    color: white;
+}
+.dark{
+    color: white;
+    background-color: rgba(40, 94, 103, 1);
+    border-radius: 20px;
+    padding: 12px 50px;
+    border: none;
+    margin:60px;
+}
+.light{
+    color: white;
+    background-color:transparent;
+    border-radius: 20px;
+    padding: 12px 50px;
+    border: 0.5px solid white;
+    margin: 90px;
+}
+.top{
+    top: 0;
+}
+.bottom{
+    background-color: rgba(252, 226, 215, 1);
+    z-index: 3;
+    bottom: 90px;
+    left: 70px;
+    border-radius: 10px;
+    width: 1165px;
+    height: 330px;
+    padding: 95px;
+}
+.txt{
+    bottom: 35%;
+    left: 18%;
+}
+.txt p{
+    color: white;
+    margin-bottom: 40px;
+}
+.bottom p{
+    font-size: 20px;
+    padding-top: 5px;
+   
+}
+.logo{
+    margin-left: 20px;
+   
+}
+footer , footer a{
+    background-color: rgba(40, 94, 103, 1);
+    color: white;
+    
+}
